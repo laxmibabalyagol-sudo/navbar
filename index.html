@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+		<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
+<!-- Link to Font Awesome for icons -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" integrity="sha384-b6lVK+yci+bfDmaY1u0zE8YYJt0TZxLEAFyYSLHId4xoVvsrQu3INevFKo+Xir8e" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+
+		<title>Page Title</title>
+	</head>
+	<body>
+		<!----navbar section---->
+	<div >
+		<nav class="navbar navbar-expand-lg navbar-light  nav-background">
+		<a class="navbar-brand" href="#">
+			<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6AbYDZulwGbDLGUWkUKHDetXGRlgo8S17QZ8YCgyNRE1E8HQNHJ4Y_hs3OyTNauiP3HE&usqp=CAU" class="nav-image"/>
+		</a>
+		<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse " id="navbarNavAltMarkup">
+			<div class="navbar-nav ml-auto">
+			<a class="nav-link active" href="#main-section-id">About Me <span class="sr-only">(current)</span></a>
+			<a class="nav-link" href="#skills-section">Skills</a>
+			<a class="nav-link" href="#projects">Projects</a>
+			<a class="nav-link" href="#contact-section-id">contact me</a>
+			
+			
+			</div>
+		</div>
+		</nav>
+</div>
+		
+
+		<!------- main section------->
+		<div id="main-section-id">
+	<div class=" main-section-background d-flex flex flex-column justify-content-center w-100">
+        <div class="text-center">
+			<h1 class="main-heading">This is Laxmi H <span>Babalyagol</span></h1>
+			<p class="main-section-paragraph">I am good in c, java, Python</p>
+			<!--button types <span class="spinner-grow spinner-grow-sm">  <span class="spinner-border spinner-border-sm"-->
+			<button class="btn btn-outline-primary about-us-button" > About Me </button>
+                <!--groups buttons -->
+                <div class="btn-groups m-3">
+                    <button class="btn btn-outline-success about-us-button " > Projects</button>
+                    <button class="btn btn-outline-danger about-us-button "  onclick="display('About-section-id')">Contact us</button>
+                </div>
+        </div>
+    </div>
+</div>
+	
+	<div id="About-section-id">
+	<div class="about-section w-100">
+		<div class= "container">
+			<div class="row">
+				<div class="col-12 col-md-6 order-1 order-md-1">
+				<!--image-shapes "rounded","rounded-circle","img-thumbnail"-->
+				<img src="https://cdn.pixabay.com/photo/2024/02/18/12/08/ai-generated-8581078_640.jpg" class="rounded-circle w-100 mt-5">
+				</div>
+
+				<div class="about-section-intro col-12 col-md-6 order-2 order-md-2">
+					<div class="text-center">
+						<h1 style = "color: white ; font-family: Roboto; font-size:55px;"  >About me</h1>
+						<h3 style = "color: white ; font-family: Roboto; font-size:35px;">give role<span>& give role</span></h3>
+						<p style = "color: #fcfc ; font-family: Roboto; font-size:18px; "> give any information about yours 
+
+ 						</p>
+						<button class="about-section-button">Let's Talk</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!---Skill Section--->
+
+
+<div class="skills-section pt-5 pb-5"  id="skills-section" >
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12">
+                    <h1 class="skills-section-sub-heading mb-3">skills :</h1>
+                </div>
+
+							<!---Sikll name --->
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://assets.htmlgoodies.com/uploads/2021/08/HTML5-696x696.png" class="skills-card-image1" />
+							<h1 class="skills-card-title">HTML</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" class="skills-card-image1" />
+							<h1 class="skills-card-title">CSS</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://ncarb.github.io/bootstrap/assets/img/bootstrap-stack.png" class="skills-card-image1" />
+							<h1 class="skills-card-title">Boostrap</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://www.liblogo.com/img-logo/ja438j4ed-javascript-logo-js-logo-the-international-conference-on-missions.png" class="skills-card-image1" />
+							<h1 class="skills-card-title">JS</h1>
+						</div>
+					</div>
+                    
+					<div class="col-12">
+                    <h1 class="skills-section-sub-heading mb-3">certificates:</h1>
+                </div>
+
+							<!---Sikll name --->
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card2 text-center mb-3">
+							<img src="data:image/webp;base64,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" class="skills-card-image" />
+							<h1 class="skills-card-title">Fronted-course</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card2 text-center mb-3">
+							<img src="https://th.bing.com/th/id/OIP.TsRK-lL953Enn5nrHsKpfAHaE7?w=257&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="skills-card-image" />
+							<h1 class="skills-card-title">UI-UX</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card2 text-center mb-3">
+							<img src="https://studybullet.com/wp-content/uploads/2022/05/1652179338_350-Exercises-Python-Programming-Mega-Pack-OOP.jpg" class="skills-card-image" />
+							<h1 class="skills-card-title">Python</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card2 text-center mb-3">
+							<img src="https://media.geeksforgeeks.org/wp-content/uploads/20230821005010/What-is-Core-Java-768.png" class="skills-card-image" />
+							<h1 class="skills-card-title">Java</h1>
+						</div>
+					</div>
+            </div>
+        </div>
+  
+  <div class="project-section" id="projects">
+            <div class="row">
+
+                <div class="col-12">
+                    <h1 class="project-section-sub-heading">Projects :</h1>
+                </div>
+
+                 <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://static.vecteezy.com/system/resources/previews/024/983/592/original/youtube-logo-transparent-free-png.png" class="project-card-image" />
+                        <h1 class="project-custom-font"> Youtube </h1>
+                    </div>  
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/031/737/196/small_2x/spotify-icon-spotify-social-media-logo-free-png.png" class="project-card-image" />
+                        <h1 class="project-custom-font"> Spotify </h1>
+                    </div>
+                    
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://static.skusavvy.com/09252208-853d-4b65-a6ce-6c3958421779.jpg" class="project-card-image" />
+                        <h1 class="project-custom-font"> Amazon </h1>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://www.pngmart.com/files/13/Instagram-Logo-PNG-Image-1.png" class="project-card-image" />
+                        <h1 class="project-custom-font">Instagram</h1>
+                    </div>
+                </div>
+
+              
+            </div>
+
+        </div>    
+    </div>
+         
+</div>
+
+</div>
+</div>
+</div>
+<!----Contact section--->
+
+<div id="contact-section-id">
+<div class="contact-page">
+	<div class=" contact-section w-100 d-flex flex-column justify-content-center ">
+    <div class="text-center m-2">
+        <button class="contact-button"><a class="nav-link" href="#About-section-id">see more</a>  </button>
+    </div>
+  
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 order-1 order-md-1">
+                    <h1 class="contact-section-heading">contact me</h1>
+                    <p class="contact-para"><i class="bi bi-telegram icons"></i>  contact @example.com</p>
+                    <p class ="contact-para"><i class="bi bi-telephone-forward-fill icons"></i>  mobile number</p>
+                    <div >
+                        <a href="your linkind id"><i class="bi bi-linkedin icons p-3"></i></a>
+                         <a href=""><i class="bi bi-instagram icons p-3"></i></a>
+                        <a href=""><i class="bi bi-github icons p-3"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 order-2 order-md-2 ">
+                   
+                   <input class = "footerName" placeholder = "Your Name" type = "text"/>
+                   <br/>
+                   <input class = "footerName" placeholder = "Your Email" type = "email"/>
+                   <br/>
+                   <textarea class = "footerName" rows="5", cols="25"></textarea>
+                   <br/>
+                   <button onclick=alert()><a href="#" onclick="alert('Successfully submitted!'); return false;">Submit</a>
+</button>
+
+                   
+               </div>
+            </div>  
+</div>
+</div>
+	
+</div>
+
+<!----straight line---->
+
+<hr class="line"/>
+
+
+<!-----copy Rights --->
+
+<p style="  text-align:center; color: #5a7184; margin-bottom:10px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-c-circle" viewBox="0 0 16 16">
+  <path d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8Zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0ZM8.146 4.992c-1.212 0-1.927.92-1.927 2.502v1.06c0 1.571.703 2.462 1.927 2.462.979 0 1.641-.586 1.729-1.418h1.295v.093c-.1 1.448-1.354 2.467-3.03 2.467-2.091 0-3.269-1.336-3.269-3.603V7.482c0-2.261 1.201-3.638 3.27-3.638 1.681 0 2.935 1.054 3.029 2.572v.088H9.875c-.088-.879-.768-1.512-1.729-1.512Z"/>
+</svg> 2025 by your name created with bootsrap</p>
+
+		
+	</body>
+</html>
+	</body>
+</html>
